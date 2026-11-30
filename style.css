@@ -190,6 +190,19 @@ p { color: var(--muted); }
 .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 30px; }
 .project-card { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: var(--surface); }
 .project-preview { min-height: 160px; display: flex; align-items: center; justify-content: center; background: var(--soft); font-size: 13px; }
+.four-ever-preview {
+    gap: 16px;
+    padding: 20px;
+    background: #f9dce4;
+}
+.four-ever-preview img {
+    width: auto;
+    height: clamp(128px, 28vw, 186px);
+    border-radius: 3px;
+    box-shadow: 0 3px 8px #522b3540;
+}
+.four-ever-preview img:first-child { transform: rotate(-7deg); }
+.four-ever-preview img:last-child { transform: rotate(7deg); }
 /* A decorative game scene fills the card preview at every screen size. */
 .crossy-preview {
     background: #d9e8cd url("assets/crossy-road-preview.svg") center / cover no-repeat;
